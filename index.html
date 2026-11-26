@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>The Last Escape</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Welcome Screen Start -->
+    <div class="welcome-screen" id="welcomeScreen">
+
+        <div class="overlay"></div>
+
+        <div class="welcome-content">
+
+            <div class="lock-icon">🔐</div>
+
+            <p class="subtitle">A MYSTERY ADVENTURE</p>
+
+            <h1>THE LAST ESCAPE</h1>
+
+            <p class="description">
+                You are trapped inside a mysterious place.
+                Solve the hidden puzzles, discover the secrets,
+                and find your way out before time runs out.
+            </p>
+
+            <button class="start-btn" onclick="startGame()">
+                START GAME
+                <span>→</span>
+            </button>
+
+            <p class="footer-text">THREE ROOMS. THREE PUZZLES. ONE WAY OUT.</p>
+            <p class="designer">Designed by Zahraa Zein</p>
+
+        </div>
+
+    </div>
+    <!-- Welcome Screen End -->
+
+
+    <!-- JavaScript File -->
+     <!-- ===== Game Screen Start ===== -->
+<div class="game-screen" id="gameScreen" style="display: none;">
+
+    <div class="game-header">
+        <h2>THE LAST ESCAPE</h2>
+        <div class="game-info">
+            <span id="roomNumber">ROOM 1 OF 3</span>
+            <span id="timer">00:00</span>
+        </div>
+    </div>
+
+    <!-- Progress Bar -->
+    <div class="progress-container">
+        <div class="progress-bar" id="progressBar"></div>
+    </div>
+
+    <!-- Room Content -->
+    <div class="room-container" id="roomContainer">
+
+        <div class="room-icon" id="roomIcon">🕯️</div>
+
+        <p class="room-label" id="roomLabel">THE FIRST CHAMBER</p>
+
+        <h1 id="roomTitle">The Forgotten Room</h1>
+
+        <p class="room-description" id="roomDescription">
+            You entered an ancient room. A mysterious message
+            is written on the wall. Solve the puzzle to continue.
+        </p>
+
+        <div class="puzzle-box">
+
+            <p class="puzzle-label">YOUR PUZZLE</p>
+
+            <h2 id="question">
+                What number comes next?
+                <br>2, 4, 8, 16, ?
+            </h2>
+
+            <input
+                type="text"
+                id="answerInput"
+                placeholder="Enter your answer..."
+                autocomplete="off"
+            >
+
+            <p id="feedback"></p>
+
+            <button class="submit-btn" onclick="checkAnswer()">
+                SUBMIT ANSWER →
+            </button>
+
+            <button class="hint-btn" onclick="showHint()">
+                💡 GET A HINT
+            </button>
+
+            <p id="hintText"></p>
+
+        </div>
+
+    </div>
+
+</div>
+<!-- ===== Game Screen End ===== -->
+
+
+<!-- ===== Winning Screen Start ===== -->
+<div class="winning-screen" id="winningScreen" style="display: none;">
+
+    <div class="winning-content">
+
+        <div class="trophy">🏆</div>
+
+        <p class="subtitle">MISSION COMPLETED</p>
+
+        <h1>YOU ESCAPED!</h1>
+
+        <p class="win-description">
+            Congratulations! You solved all the puzzles
+            and successfully escaped the mysterious rooms.
+        </p>
+
+        <div class="final-time">
+            <p>YOUR COMPLETION TIME</p>
+            <h2 id="finalTime">00:00</h2>
+        </div>
+
+        <button class="start-btn" onclick="restartGame()">
+            PLAY AGAIN ↻
+        </button>
+
+    </div>
+
+</div>
+<!-- ===== Winning Screen End ===== -->
+    <script src="script.js"></script>
+
+</body>
+</html>
