@@ -200,7 +200,7 @@ h1 {
 }
 
 .progress-bar {
-    width: 33.33%;
+    width: 0%;
     height: 100%;
     background: #c9a96e;
     transition: width 0.6s ease;
@@ -530,3 +530,26 @@ h1 {
 }
 
 /* ===== Winning Effects End ===== */
+
+/* ===== Sound Control ===== */
+.sound-toggle {
+    background: rgba(201, 169, 110, 0.08);
+    border: 1px solid rgba(201, 169, 110, 0.45);
+    color: #e8d3a7;
+    border-radius: 4px;
+    padding: 8px 12px;
+    font: 11px Arial, sans-serif;
+    letter-spacing: 1.5px;
+    cursor: pointer;
+    transition: background 0.25s ease, border-color 0.25s ease;
+}
+.sound-toggle:hover {
+    background: rgba(201, 169, 110, 0.2);
+    border-color: #c9a96e;
+}
+@media (max-width: 600px) {
+    .sound-toggle {
+        padding: 7px 9px;
+        font-size: 10px;
+    }
+}

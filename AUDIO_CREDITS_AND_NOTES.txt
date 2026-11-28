@@ -1,0 +1,22 @@
+THE LAST ESCAPE - Updated audio and progress build
+
+Files:
+- index.html
+- style.css
+- script.js
+
+Audio:
+- Background suspense ambience: "Suspense.ogg" by Tamlin Lollis Love, CC BY-SA 3.0.
+  Source: https://commons.wikimedia.org/wiki/File:Suspense.ogg
+- Clock recording: "Tick2.ogg" by Marble Toast, CC0 1.0.
+  Source: https://commons.wikimedia.org/wiki/File:Tick2.ogg
+
+The audio is streamed from Wikimedia Commons, so an internet connection is required
+for the music and ticking to play. Press START GAME first; browsers block audio
+autoplay until a user action. The SOUND ON/OFF button controls both tracks.
+
+Progress behavior:
+0% at game start, 33.33% after solving room 1, 66.67% after room 2,
+and 100% after room 3.
+
+Timer remains elapsed-time (counting upward), matching the existing project.
